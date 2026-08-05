@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, ArrowUpRight, Globe } from 'lucide-react';
+import { getAssetPath } from '../utils/assets';
 
 export const Navbar: React.FC = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -28,7 +29,7 @@ export const Navbar: React.FC = () => {
           <a href="#" className="flex items-center gap-3.5 group">
             <div className="w-10 h-10 rounded-full overflow-hidden bg-purple-950/80 border-2 border-purple-400/30 p-1 flex items-center justify-center group-hover:border-cyan-400 transition-all shadow-md group-hover:scale-105">
               <img
-                src="/assets/NBC Logo.png"
+                src={getAssetPath('assets/NBC_Logo.png')}
                 alt="NBC Logo"
                 className="w-full h-full object-contain rounded-full"
               />
@@ -66,7 +67,7 @@ export const Navbar: React.FC = () => {
           {/* Action CTAs */}
           <div className="hidden md:flex items-center gap-4">
             <a
-              href="https://github.com"
+              href="https://github.com/Pinghtdog/NBC"
               target="_blank"
               rel="noreferrer"
               className="p-2.5 rounded-xl bg-purple-950/60 hover:bg-purple-900/60 border border-purple-500/20 text-slate-200 hover:text-white transition-all"

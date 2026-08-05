@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Mail, Phone, ArrowUpRight, Check, Copy, Globe } from 'lucide-react';
 import { TEAM_MEMBERS } from '../data/team';
+import { getAssetPath } from '../utils/assets';
 
 export const Footer: React.FC = () => {
   const [copied, setCopied] = useState(false);
@@ -87,7 +88,7 @@ export const Footer: React.FC = () => {
           
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-full overflow-hidden bg-purple-950 border border-purple-400/30 p-0.5 flex items-center justify-center">
-              <img src="/assets/NBC Logo.png" alt="NBC Logo" className="w-full h-full object-contain rounded-full" />
+              <img src={getAssetPath('assets/NBC_Logo.png')} alt="NBC Logo" className="w-full h-full object-contain rounded-full" />
             </div>
             <div>
               <span className="font-bold text-white tracking-wider text-base">NBC</span>
@@ -100,7 +101,7 @@ export const Footer: React.FC = () => {
             <a href="#projects" className="hover:text-white transition-colors">Projects</a>
             <a href="#tech" className="hover:text-white transition-colors">Tech Stack</a>
             <a href="#team" className="hover:text-white transition-colors">Team</a>
-            <a href="https://github.com" target="_blank" rel="noreferrer" className="hover:text-white transition-colors flex items-center gap-1.5">
+            <a href="https://github.com/Pinghtdog/NBC" target="_blank" rel="noreferrer" className="hover:text-white transition-colors flex items-center gap-1.5">
               <Globe className="w-4 h-4 text-cyan-400" /> Repository
             </a>
           </div>

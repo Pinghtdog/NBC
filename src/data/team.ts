@@ -1,3 +1,5 @@
+import { getAssetPath } from '../utils/assets';
+
 export interface TeamMember {
   id: string;
   name: string;
@@ -21,7 +23,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     category: 'Lead',
     phone: '09662231048',
     email: 'liyahregacho@gmail.com',
-    image: '/assets/Aliyah.jpg',
+    image: getAssetPath('assets/Aliyah.jpg'),
     bio: 'Leads project strategy, system architecture planning, and end-to-end full-stack web integration for high-performance applications.',
     responsibilities: [
       'Overall project management and coordination',
@@ -40,7 +42,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     category: 'Web Dev',
     phone: '09953997871',
     email: 'ashleesean2015@gmail.com',
-    image: '/assets/Ashlee.jpg',
+    image: getAssetPath('assets/Ashlee.jpg'),
     bio: 'Crafts responsive user interfaces, dynamic frontend components, and ensures seamless client-side integration with backend services.',
     responsibilities: [
       'Frontend web development',
@@ -59,7 +61,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     category: 'Mobile Dev',
     phone: '09452559844',
     email: 'janeengabrielle4@gmail.com',
-    image: '/assets/Janeen.jpg',
+    image: getAssetPath('assets/Janeen.jpg'),
     bio: 'Specializes in intuitive mobile UI/UX design, cross-platform app performance, and seamless user experience optimization.',
     responsibilities: [
       'Mobile application development',
@@ -78,7 +80,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     category: 'Mobile Dev',
     phone: '09452235495',
     email: 'leejasminadolfo@gmail.com',
-    image: '/assets/Lee Jasmin.jpg',
+    image: getAssetPath('assets/Lee_Jasmin.jpg'),
     bio: 'Focuses on core mobile feature development, backend logic integration, performance tuning, and fluid user flow experiences.',
     responsibilities: [
       'Mobile feature development and testing',
@@ -98,7 +100,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     category: 'Full-Stack',
     phone: '09923375882',
     email: 'kierulfkelvin@gmail.com',
-    image: '/assets/Kelvin.jpg',
+    image: getAssetPath('assets/Kelvin.jpg'),
     bio: 'Drives cross-platform engineering, backend logic design, local system debugging, and scalable edge & Web3 integrations.',
     responsibilities: [
       'Cross-platform development support',

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, Terminal, Check, Copy, Trophy } from 'lucide-react';
+import { getAssetPath } from '../utils/assets';
 
 export const HeroSection: React.FC = () => {
   const [copied, setCopied] = useState(false);
@@ -18,11 +19,11 @@ export const HeroSection: React.FC = () => {
       {/* Background Picture 4 with NBC Purple & Cyan Gradient Overlay */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/assets/4.jpg"
+          src={getAssetPath('assets/4.jpg')}
           alt="Team NBC Background"
           className="w-full h-full object-cover object-center opacity-55 scale-105"
           onError={(e) => {
-            (e.target as HTMLImageElement).src = '/assets/team_group.jpg';
+            (e.target as HTMLImageElement).src = getAssetPath('assets/team_group.jpg');
           }}
         />
         {/* Soft NBC Logo-Inspired Dark Purple & Cyan Overlays */}
@@ -47,7 +48,7 @@ export const HeroSection: React.FC = () => {
           >
             <div className="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-purple-950/80 border border-purple-500/30 text-xs font-mono text-slate-200 shadow-xl backdrop-blur-md">
               <div className="w-6 h-6 rounded-full overflow-hidden bg-slate-950 p-0.5 border border-cyan-400/50 flex-shrink-0">
-                <img src="/assets/NBC Logo.png" alt="NBC Logo" className="w-full h-full object-contain rounded-full" />
+                <img src={getAssetPath('assets/NBC_Logo.png')} alt="NBC Logo" className="w-full h-full object-contain rounded-full" />
               </div>
               <span className="font-bold text-white tracking-wider">TEAM NBC</span>
               <span className="text-purple-400">•</span>
