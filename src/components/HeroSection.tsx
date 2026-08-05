@@ -134,7 +134,7 @@ export const HeroSection: React.FC = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.5 }}
-            className="pt-8 border-t border-purple-500/20 grid grid-cols-3 gap-6 text-left max-w-2xl"
+            className="pt-8 border-t border-purple-500/20 grid grid-cols-2 gap-8 text-left max-w-md"
           >
             <div>
               <div className="text-3xl sm:text-4xl font-extrabold text-white font-mono flex items-center gap-1.5">
@@ -143,13 +143,7 @@ export const HeroSection: React.FC = () => {
               <div className="text-xs sm:text-sm text-slate-400 mt-1">Core NBC Members</div>
             </div>
             <div>
-              <div className="text-3xl sm:text-4xl font-extrabold text-cyan-300 font-mono flex items-center gap-1.5">
-                1st <span className="text-xs sm:text-sm text-cyan-400 font-sans uppercase">DOST Award</span>
-              </div>
-              <div className="text-xs sm:text-sm text-slate-400 mt-1">Game Dev Winner</div>
-            </div>
-            <div>
-              <div className="text-3xl sm:text-4xl font-extrabold text-purple-400 font-mono">3+</div>
+              <div className="text-3xl sm:text-4xl font-extrabold text-cyan-400 font-mono">3+</div>
               <div className="text-xs sm:text-sm text-slate-400 mt-1">Specialized Pillars</div>
             </div>
           </motion.div>
