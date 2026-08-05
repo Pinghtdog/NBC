@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { PROJECTS } from '../data/projects';
 import type { Project } from '../data/projects';
-import { Activity, Trophy, ShieldCheck, ArrowRight, X, Sparkles, Check, Cpu, Rocket, Shield, Clock } from 'lucide-react';
+import { Activity, Trophy, ShieldCheck, ArrowRight, X, Sparkles, Check, Cpu, Rocket, Clock } from 'lucide-react';
 
 const ICON_MAP: Record<string, React.ElementType> = {
   Activity,
