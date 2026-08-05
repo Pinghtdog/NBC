@@ -23,14 +23,14 @@ export const PROJECTS: Project[] = [
     category: 'Smart City / Telehealth',
     description: 'Automated Telehealth and Medical Assistance Network — a city-wide healthcare coordination platform unifying patients, hospitals, emergency responders, and LGUs into one real-time digital ecosystem.',
     award: '🏅 Top 5 Finalist — 1st Naga City Mayoral Hackathon (among 200+ teams)',
-    tags: ['React', 'Supabase', 'Healthcare', 'Smart City', 'AI Triage'],
+    tags: ['React', 'Supabase', 'Healthcare', 'Smart City', 'AI Triage', 'GPS Dispatch'],
     metrics: [
       { label: 'Hackathon Rank', value: 'Top 5 Finalist' },
       { label: 'Competing Teams', value: '200+ Teams' },
       { label: 'Triage Speed', value: '3.5x Faster' }
     ],
-    accentColor: '#3B82F6',
-    bgGradient: 'from-blue-600/20 via-slate-900 to-slate-950',
+    accentColor: '#8B5CF6',
+    bgGradient: 'from-purple-900/30 via-slate-900 to-purple-950/60',
     iconName: 'Activity',
     details: [
       'Top 5 Finalist at 1st Naga City Mayoral Hackathon out of 200+ competing teams.',
@@ -82,47 +82,6 @@ export const PROJECTS: Project[] = [
         title: 'System Integration',
         desc: 'Full LGU integration with interoperability across hospitals and existing health systems.'
       }
-    ]
-  },
-  {
-    id: 'trash-dash',
-    title: 'Trash Dash',
-    category: 'Multiplayer 2D Game',
-    description: 'A fast-paced 6-player competitive multiplayer pixel-art game highlighting environmental awareness and waste management challenges.',
-    award: '🏆 1st Place Winner — DOST Esports Game Dev Challenge',
-    tags: ['Godot Engine', 'Aseprite', 'Multiplayer', 'Pixel Art'],
-    metrics: [
-      { label: 'Award', value: '1st Place' },
-      { label: 'Max Players', value: '6-Player Netcode' },
-      { label: 'Frame Rate', value: '60 FPS Pixel Perfect' }
-    ],
-    accentColor: '#10B981',
-    bgGradient: 'from-emerald-600/20 via-slate-900 to-slate-950',
-    iconName: 'Trophy',
-    details: [
-      'Built in Godot Engine with custom physics and predictive rollback netcode.',
-      'Hand-crafted 16-bit pixel graphics and sprite sheet animations authored in Aseprite.',
-      'Awarded top honors at the Department of Science and Technology (DOST) Game Dev Challenge.'
-    ]
-  },
-  {
-    id: 'multisig-manager',
-    title: 'Decentralized Multi-Sig Transaction Manager',
-    category: 'Web3 / Blockchain',
-    description: 'Local CLI and web interface utilities for compiling, signing, and executing complex multi-signature transactions on distributed networks.',
-    tags: ['Cardano CLI', 'Shell', 'Web3'],
-    metrics: [
-      { label: 'Security Standard', value: 'eUTXO Native' },
-      { label: 'Key Signatures', value: 'M-of-N Threshold' },
-      { label: 'Execution Cost', value: 'Zero Middleman Fee' }
-    ],
-    accentColor: '#06B6D4',
-    bgGradient: 'from-cyan-600/20 via-slate-900 to-slate-950',
-    iconName: 'ShieldCheck',
-    details: [
-      'Generates and manages multi-key witness signatures directly via local Cardano CLI tools.',
-      'Interactive Web dashboard to visualize pending transaction proposals and quorum status.',
-      'Zero third-party custodian dependencies; 100% self-hosted security model.'
     ]
   }
 ];
